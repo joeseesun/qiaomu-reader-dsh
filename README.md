@@ -1,6 +1,6 @@
 # 乔木阅读 · DeepSeek Harness
 
-> v1.9.6 支持 DeepSeek Harness 0.3.0-rc.3。[验证范围与恢复](docs/DSH-0.3.0-RC3.md)。
+> v1.9.7 支持 DeepSeek Harness 0.3.0-rc.4。[验证范围与恢复](docs/DSH-0.3.0-RC4.md)。
 
 > v1.9.3：支持 DeepSeek Harness 0.2.2-rc.3；[本次兼容验证](docs/DSH-0.2.2-RC3.md)。保留 v1.9.0 的 PDF 伴读关联全文，超过 180000 字符均匀摘取并标注范围；恢复命名目的地、页内坐标和可点击内链。保留离线朱雀、完整主题、书签、翻译与朗读。[适配与验证范围](docs/READER-ADAPTATION.md)。
 
